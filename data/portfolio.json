@@ -1,0 +1,268 @@
+{
+  "site": {
+    "brandLetter": "d",
+    "wordmark": "dawoodk",
+    "pageTitle": "Muhammad Dawood Khan — CEO at DK IT SOLUTION | Computer Science & IT Leader",
+    "metaDescription": "Muhammad Dawood Khan — CEO at DK IT SOLUTION, Computer Science graduate, and IT leader specializing in software & web development, cloud services, IT infrastructure, cybersecurity, AI/ML, and IoT.",
+    "defaultTheme": "dark",
+    "accentDark": "#4FD1A5",
+    "accentLight": "#0F6B4F",
+    "cvPath": "assets/Muhammad-Dawood-Khan-CV.pdf",
+    "footerBio": "Muhammad Dawood Khan — CEO at DK IT SOLUTION & Computer Science graduate delivering reliable IT, software, web, cloud, and security solutions.",
+    "copyright": "DAWOODK · Muhammad Dawood Khan. All rights reserved."
+  },
+  "hero": {
+    "statusPill": "CEO at DK IT SOLUTION · Available for IT & software engagements",
+    "eyebrow": "MUHAMMAD DAWOOD KHAN · COMPUTER SCIENCE & IT LEADER",
+    "headlineTop": "Reliable IT & software",
+    "headlineAccent": "for client success",
+    "subtitle": "Computer Science graduate and CEO leading DK IT SOLUTION across software development, web engineering, cloud services, IT infrastructure, cybersecurity, and AI/ML solutions.",
+    "primaryCta": "Start a project",
+    "secondaryCta": "View experience",
+    "cvCta": "Original CV (PDF)",
+    "stats": [
+      { "value": "CEO", "label": "DK IT SOLUTION (2025–Now)" },
+      { "value": "7", "label": "Core IT service pillars" },
+      { "value": "BS CS", "label": "University of Haripur" },
+      { "value": "3 Certs", "label": "NAVTTC AI & Cisco" }
+    ],
+    "archCard": {
+      "title": "dk-it-solution / delivery",
+      "badge": "end-to-end",
+      "row1LeftTitle": "IT Consulting",
+      "row1LeftSub": "Discovery · workflow audit",
+      "row1RightTitle": "Software & Web",
+      "row1RightSub": "Custom apps · responsive UI",
+      "coreTitle": "IT Infrastructure & Security Core",
+      "coreSub": "System uptime · data protection · RBAC · upgrades",
+      "row2LeftTitle": "Cloud & Support",
+      "row2LeftSub": "Deployment · maintenance",
+      "row2RightTitle": "Training & Docs",
+      "row2RightSub": "Staff orientation · guides",
+      "row3LeftTitle": "AI / ML & IoT",
+      "row3LeftSub": "NAVTTC · Cisco certified",
+      "row3RightTitle": "Digital Marketing",
+      "row3RightSub": "Client reach · growth",
+      "footerLeft": "Haripur · Islamabad · Pakistan",
+      "footerRight": "BS Computer Science"
+    }
+  },
+  "scaleStrip": [
+    { "value": "01/02/2025", "meta": "CEO · DK IT SOLUTION", "link": "Haripur, Pakistan →", "href": "#experience" },
+    { "value": "2022–2024", "meta": "ADMIN / IT OFFICER", "link": "Sunset Heights PVT →", "href": "#experience" },
+    { "value": "2018–2022", "meta": "BS IN COMPUTER SCIENCE", "link": "University of Haripur →", "href": "#credentials" },
+    { "value": "3 Verified", "meta": "INDUSTRY CERTIFICATIONS", "link": "NAVTTC AI · Cisco →", "href": "#credentials" }
+  ],
+  "domainPills": [
+    "Software & Web Development",
+    "Cloud Services & Hosting",
+    "Cybersecurity & Data Protection",
+    "AI, Deep Learning & ML",
+    "Internet of Things (IoT)",
+    "IT Consulting & Training"
+  ],
+  "services": {
+    "eyebrow": "01 / WORK WITH ME",
+    "title": "What DK IT SOLUTION delivers",
+    "lead": "Practical, end-to-end IT capabilities engineered to help organizations build software, secure infrastructure, and grow online.",
+    "items": [
+      {
+        "index": "01",
+        "title": "IT Consulting & Project Coordination",
+        "description": "Technical advisory, workflow optimization, and cross-team coordination bridging technical execution and business goals.",
+        "bestFor": "Teams needing clear IT planning & technical leadership",
+        "tags": ["IT Consulting", "Workflows", "Data Mgmt"]
+      },
+      {
+        "index": "02",
+        "title": "Software & Web Development",
+        "description": "Custom software systems and responsive websites built with clean architecture, analytical rigor, and usability.",
+        "bestFor": "Businesses launching custom apps or modern web presence",
+        "tags": ["Software Dev", "Web Dev", "Responsive"]
+      },
+      {
+        "index": "03",
+        "title": "Cloud Services & Integration",
+        "description": "Cloud deployment planning, seamless IT integration, and dependable operational environments for client workloads.",
+        "bestFor": "Organizations migrating or scaling digital infrastructure",
+        "tags": ["Cloud", "Integration", "Uptime"]
+      },
+      {
+        "index": "04",
+        "title": "IT Support, Maintenance & Security",
+        "description": "Hardware and software troubleshooting, system enhancements, upgrades, and security controls that safeguard confidential data.",
+        "bestFor": "Keeping systems reliable, upgraded, and secure",
+        "tags": ["IT Support", "Security", "Upgrades"]
+      },
+      {
+        "index": "05",
+        "title": "Training, Docs & Digital Marketing",
+        "description": "Staff orientation, structured IT documentation, and digital marketing services that expand client visibility and team readiness.",
+        "bestFor": "Onboarding staff and growing brand reach online",
+        "tags": ["Training", "IT Docs", "Digital Marketing"]
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "02 / CAREER EXPERIENCE",
+    "title": "Leadership & Operations",
+    "lead": "From hands-on enterprise IT administration and project coordination to leading an IT solutions company.",
+    "featured": {
+      "eyebrow": "CURRENT ROLE / 01/02/2025 — PRESENT",
+      "title": "DK IT SOLUTION — Chief Executive Officer (CEO)",
+      "description": "Leading DK IT SOLUTION in Haripur, Pakistan, overseeing client delivery across seven core IT pillars—helping organizations modernize operations through consulting, custom software, web platforms, cloud infrastructure, ongoing support, staff training, and digital marketing.",
+      "stack": "· IT Consulting · Software Development · Web Development · Cloud Services · IT Support & Maintenance · Training & Development · Digital Marketing",
+      "kpis": [
+        { "value": "07", "label": "IT Service Lines Directed" },
+        { "value": "2025–Now", "label": "Active Executive Leadership" },
+        { "value": "Haripur", "label": "Headquarters · Pakistan" }
+      ]
+    },
+    "roles": [
+      {
+        "period": "12/2022 — 10/2024 · Islamabad, Pakistan",
+        "title": "Sunset Heights PVT — Admin / IT Officer",
+        "role": "IT Infrastructure, Security & Project Coordination",
+        "summary": "Performed administrative duties and directed IT operations to improve organizational performance in a fast-paced environment—evolving into a core project coordinator, engagement resource, and data manager.",
+        "bullets": [
+          "Ensured IT integration and high system uptime by coordinating and managing organizational IT infrastructure.",
+          "Diagnosed hardware and software problems, executed system enhancements and upgrades, and instituted security measures to safeguard confidential data.",
+          "Created, modified, and updated IT-related training documentation and oriented staff on required technologies.",
+          "Applied project management skills across teams to improve cross-team communication and workflow processes."
+        ],
+        "footerTags": "IT Infrastructure · Data Security · Staff Training · Project Coordination · Data Management"
+      }
+    ]
+  },
+  "stack": {
+    "eyebrow": "03 / TECHNICAL MATRIX",
+    "title": "What I work with",
+    "mutedTitle": "Systems, AI & IT Ops.",
+    "lead": "A grounded foundation spanning Computer Science fundamentals, cybersecurity, IoT, AI/ML, and operational IT management.",
+    "rows": [
+      {
+        "category": "ENGINEERING",
+        "items": ["Software Development", "Web Development", "Cloud Services", "Problem Solving & Programming"]
+      },
+      {
+        "category": "AI & IOT",
+        "items": ["Artificial Intelligence", "Deep Learning", "Machine Learning", "Internet of Things (IoT)"]
+      },
+      {
+        "category": "SECURITY & IT",
+        "items": ["Cybersecurity", "Data Protection", "System Uptime & Integration", "Hardware & Software Maintenance"]
+      },
+      {
+        "category": "LEADERSHIP",
+        "items": ["IT Consulting", "Project Coordination", "Technical Documentation", "Staff Training", "Digital Marketing"]
+      },
+      {
+        "category": "COMMUNICATION",
+        "items": ["Urdu (Mother Tongue)", "English (Professional)", "Team & Autonomous Execution"]
+      }
+    ]
+  },
+  "certifications": {
+    "eyebrow": "04 / VERIFIED TRAINING",
+    "title": "Certifications",
+    "lead": "Recognized national and industry training across Artificial Intelligence, Cybersecurity, and the Internet of Things.",
+    "items": [
+      {
+        "badge": "AI / ML",
+        "date": "22/02/2022",
+        "title": "Artificial Intelligence (Deep Learning & Machine Learning)",
+        "issuer": "National Vocational & Technical Training Commission (NAVTTC)",
+        "description": "Applied training in machine learning workflows, deep learning concepts, and analytical problem-solving.",
+        "code": "issuer: NAVTTC · date: 2022-02-22",
+        "copyValue": "NAVTTC — Artificial Intelligence (Deep Learning & Machine Learning) | 22/02/2022"
+      },
+      {
+        "badge": "SEC",
+        "date": "23/11/2020",
+        "title": "Introduction to Cybersecurity",
+        "issuer": "Cisco Networking Academy (CISCO)",
+        "description": "Foundations of threat awareness, network defense principles, and protecting confidential organizational systems.",
+        "code": "issuer: CISCO · date: 2020-11-23",
+        "copyValue": "CISCO — Introduction to Cybersecurity | 23/11/2020"
+      },
+      {
+        "badge": "IOT",
+        "date": "25/11/2020",
+        "title": "Introduction to IoT",
+        "issuer": "Cisco Networking Academy (CISCO)",
+        "description": "Core concepts of connected devices, sensor networks, digital transformation, and smart infrastructure integration.",
+        "code": "issuer: CISCO · date: 2020-11-25",
+        "copyValue": "CISCO — Introduction to IoT | 25/11/2020"
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "05 / ACADEMIC BACKGROUND",
+    "title": "Education",
+    "items": [
+      {
+        "period": "2018-08 — 2022-07",
+        "title": "BS in Computer Science — The University of Haripur",
+        "sub": "Hattar Road Near Swat Chowk, 22620, Haripur, Pakistan",
+        "meta": "uoh.edu.pk ↗",
+        "url": "http://uoh.edu.pk/"
+      },
+      {
+        "period": "2015-07 — 2017-07",
+        "title": "FSC Pre-Engineering (HSSC) — BISE Abbottabad",
+        "sub": "Haripur, Pakistan",
+        "meta": "Higher Secondary",
+        "url": ""
+      },
+      {
+        "period": "2013-04 — 2015-06",
+        "title": "Matriculation — BISE Abbottabad",
+        "sub": "Haripur, Pakistan",
+        "meta": "Secondary",
+        "url": ""
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "06 / ABOUT MUHAMMAD DAWOOD KHAN",
+    "initials": "MDK",
+    "name": "Muhammad Dawood Khan",
+    "role": "CEO at DK IT SOLUTION · Computer Science Graduate",
+    "location": "Haripur, Pakistan",
+    "languages": ["Urdu (Mother Tongue)", "English (Proficient)"],
+    "lead": "A dedicated team player with strong analytical skills and a determined approach to achieving results—combining a BS in Computer Science with real-world IT infrastructure leadership and executive delivery.",
+    "text": "Effective communicator capable of explaining technical concepts clearly to both technical and non-technical audiences. Experienced in completing academic projects and enterprise IT operations with discipline and integrity, focused on leveraging technical skills in challenging environments that encourage technological creativity.",
+    "highlights": [
+      { "title": "Analytical", "text": "Structured problem-solving in software & systems" },
+      { "title": "Communicator", "text": "Clear technical & non-technical alignment" },
+      { "title": "Coordinator", "text": "Cross-team workflow & data management" },
+      { "title": "Integrity", "text": "Disciplined execution & data security" }
+    ],
+    "focusText": "IT Consulting, Software & Web Development, Cloud Services, Cybersecurity & AI Solutions",
+    "dob": "29/06/1999",
+    "nationality": "Pakistani"
+  },
+  "proof": {
+    "eyebrow": "07 / TRACK RECORD",
+    "title": "Grounded in real delivery",
+    "lead": "Key milestones verified across education, industry certifications, and organizational IT roles.",
+    "items": [
+      { "index": "01", "title": "Executive Leadership", "description": "Serving as CEO of DK IT SOLUTION in Haripur since February 2025 across 7 client IT service lines.", "linkLabel": "View role details →", "href": "#experience" },
+      { "index": "02", "title": "Enterprise IT Uptime", "description": "Managed IT infrastructure, upgrades, and confidential data protection at Sunset Heights PVT (Islamabad).", "linkLabel": "View responsibilities →", "href": "#experience" },
+      { "index": "03", "title": "NAVTTC AI Certification", "description": "Completed Artificial Intelligence (Deep Learning and Machine Learning) training on 22/02/2022.", "linkLabel": "See certification →", "href": "#credentials" },
+      { "index": "04", "title": "Cisco Security & IoT", "description": "Certified in Introduction to Cybersecurity and Introduction to IoT via Cisco Networking Academy.", "linkLabel": "See Cisco credentials →", "href": "#credentials" },
+      { "index": "05", "title": "Computer Science Degree", "description": "4-year BS in Computer Science completed at The University of Haripur (2018–2022).", "linkLabel": "uoh.edu.pk ↗", "href": "http://uoh.edu.pk/" },
+      { "index": "06", "title": "Training & Documentation", "description": "Authored IT documentation and oriented staff on required tools while coordinating cross-team workflows.", "linkLabel": "Get in touch →", "href": "#contact" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "08 / CONTACT",
+    "titleTop": "Have something worth building?",
+    "titleAccent": "Let’s talk",
+    "lead": "CEO at DK IT SOLUTION · Haripur, Pakistan. Available for IT consulting, software & web projects, and infrastructure engagements.",
+    "email": "dawoodofficial1810@gmail.com",
+    "phone": "(+92) 3103317179",
+    "phoneRaw": "+923103317179",
+    "address": "Adda Derband Mohalla Asifabad, 22620, Haripur, Pakistan"
+  }
+}

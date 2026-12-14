@@ -1,0 +1,12 @@
+{
+  "name": "dawood-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website and WordPress-style CMS admin dashboard for Muhammad Dawood Khan",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
